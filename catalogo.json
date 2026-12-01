@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T06:53:22Z",
+  "updated_at": "2026-12-01T01:22:56Z",
   "source": "Internet Archive (open-license/public-domain filter)",
   "items": [
     {
@@ -117,6 +117,18 @@
       "url": "https://archive.org/download/Mercadores.da.Duvida-Documentario.2014/Mercadores.da%20Duvida-Document%C3%A1rio.2014.mp4",
       "group": "Documentários em Português",
       "year": "2014",
+      "creator": "",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Internet Archive",
+      "misses": 0,
+      "last_status": "active"
+    },
+    {
+      "id": "NoJardimDeDarwinDublado/O Grande Debate[mvm].mp4",
+      "title": "No Jardim de Darwin [Dublado] Documentário",
+      "url": "https://archive.org/download/NoJardimDeDarwinDublado/O%20Grande%20Debate%5Bmvm%5D.mp4",
+      "group": "Documentários em Português",
+      "year": "",
       "creator": "",
       "license": "http://creativecommons.org/publicdomain/mark/1.0/",
       "source": "Internet Archive",
@@ -274,6 +286,18 @@
       "group": "Filmes em Português",
       "year": "2024-07-02",
       "creator": "Fred Ramos",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Internet Archive",
+      "misses": 0,
+      "last_status": "active"
+    },
+    {
+      "id": "corra-querida-corra-2022-1080p-web-dl-dual-5.1/Corra, Querida, Corra 2022 1080p WEB-DL DUAL 5.1.mp4",
+      "title": "Corra, Querida, Corra 2022 1080p WEB DL DUAL 5.1",
+      "url": "https://archive.org/download/corra-querida-corra-2022-1080p-web-dl-dual-5.1/Corra%2C%20Querida%2C%20Corra%202022%201080p%20WEB-DL%20DUAL%205.1.mp4",
+      "group": "Filmes em Português",
+      "year": "",
+      "creator": "",
       "license": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "Internet Archive",
       "misses": 0,

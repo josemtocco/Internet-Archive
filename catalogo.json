@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T17:50:19Z",
+  "updated_at": "2026-12-09T03:24:50Z",
   "source": "Internet Archive (open-license/public-domain filter)",
   "items": [
     {
@@ -298,6 +298,18 @@
       "group": "Filmes em Português",
       "year": "",
       "creator": "",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Internet Archive",
+      "misses": 0,
+      "last_status": "active"
+    },
+    {
+      "id": "de-leve-rap-do-bolso-caro-zapzap/De Leve - Rap do BolsoCaro zapzap.mp4",
+      "title": "De Leve Rap Do Bolso Caro Zapzap",
+      "url": "https://archive.org/download/de-leve-rap-do-bolso-caro-zapzap/De%20Leve%20-%20Rap%20do%20BolsoCaro%20zapzap.mp4",
+      "group": "Filmes em Português",
+      "year": "2026-09-10",
+      "creator": "De Leve",
       "license": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "Internet Archive",
       "misses": 0,

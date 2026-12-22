@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:35:49Z",
+  "updated_at": "2026-12-22T00:11:40Z",
   "source": "Internet Archive (open-license/public-domain filter)",
   "items": [
     {
@@ -541,7 +541,7 @@
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source": "Internet Archive",
       "misses": 0,
-      "last_status": "unknown_preserved"
+      "last_status": "active"
     },
     {
       "id": "MastersOfMoney-Legendado/Hayek - Documentario.mp4",
@@ -589,7 +589,7 @@
       "license": "http://creativecommons.org/publicdomain/mark/1.0/",
       "source": "Internet Archive",
       "misses": 0,
-      "last_status": "unknown_preserved"
+      "last_status": "active"
     },
     {
       "id": "morte-morte-morte-2022-blu-ray-1080p-dual-5.1/Morte, Morte, Morte 2022 BluRay 1080p DUAL 5.1.mp4",
